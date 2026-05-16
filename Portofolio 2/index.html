@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaktau</title>
+    <link rel="stylesheet" href="bagian.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <ul class="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <h1>Hello my name</h1>
+    <h2>I'm a web developer</h2>
+
+    <!-- ABOUT -->
+    <div class="about">
+        <div class="container">
+            <h3>About Me</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+
+
+        <div class="container">
+            <h3>My Expertise</h3>
+            <h4> soft Skills</h4>
+            <div class="skill-item">
+                <p>HTML</p>
+                <div class="bar">
+                    <div data-skill="90%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <p>CSS</p>
+                <div class="bar">
+                    <div data-skill="80%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <p>JavaScript</p>
+                <div class="bar">
+                    <div data-skill="10%"></div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <p>MS Word</p>
+                <div class="bar">
+                    <div data-skill="95%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br>
+    <br>
+
+    <div class="container">
+
+        <h4> soft Skills</h4>
+        <div class="skill-item">
+            <p>HTML</p>
+            <div class="bar">
+                <div data-skill="90%"></div>
+            </div>
+        </div>
+
+        <div class="skill-item">
+            <p>CSS</p>
+            <div class="bar">
+                <div data-skill="80%"></div>
+            </div>
+        </div>
+
+        <div class="skill-item">
+            <p>JavaScript</p>
+            <div class="bar">
+                <div data-skill="10%"></div>
+            </div>
+        </div>
+
+        <div class="skill-item">
+            <p>MS Word</p>
+            <div class="bar">
+                <div data-skill="95%"></div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+
+
+    <div class="line">
+        <h1>My Projects</h1>
+    </div>
+    <!-- PROJECT -->
+    <div class="container">
+        <div class="catalog">
+            <div class="project">
+                <h3>Project 1</h3>
+                <p>Deskripsi dummy project kamu.</p>
+            </div>
+            <div class="project">
+                <h3>Project 2</h3>
+                <p>Deskripsi dummy project kamu.</p>
+            </div>
+            <div class="project">
+                <h3>Project 3</h3>
+                <p>Deskripsi dummy project kamu.</p>
+            </div>
+        </div>
+    </div>
+    <script>
+        const skills = document.querySelectorAll('.bar div');
+
+        skills.forEach(skill => {
+            const value = skill.getAttribute('data-skill');
+            skill.style.width = value;
+        });
+    </script>
+</body>
+
+</html>
